@@ -57,7 +57,7 @@ export default function RootLayout({
       >
         <Toaster />
         {children}
-        <Analytics />
+        {/* <Analytics /> */}
         <Script
           defer
           src="https://cloud.umami.is/script.js"
