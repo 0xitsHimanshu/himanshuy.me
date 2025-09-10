@@ -13,7 +13,7 @@ import { Cursor } from "@/components/ui/cursor";
 
 export default function Home() {
   return (
-    <main className="min-h-screen relative scroll-smooth select-none">
+    <main className="min-h-screen relative scroll-smooth select-none overflow-x-hidden max-w-[100vw] w-full">
       <Navbar />
       <ResumeButton />
       <Introduction />

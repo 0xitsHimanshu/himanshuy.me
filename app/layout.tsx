@@ -52,12 +52,17 @@ export default function RootLayout({
         className={cn(
           inter.className,
           spaceGrotesk.variable,
-          JetBrainsMono.variable,
+          JetBrainsMono.variable
         )}
       >
         <Toaster />
         {children}
         <Analytics />
+        <Script
+          defer
+          src="https://cloud.umami.is/script.js"
+          data-website-id="1865cc95-443d-4e2c-ab08-013cd75e794f"
+        ></Script>
       </body>
     </html>
   );

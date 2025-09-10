@@ -27,16 +27,18 @@ import { CardContainer, CardItem } from "./3d-card";
 export const Introduction = () => {
   return (
     <SectionWrapper>
-      <div className="flex flex-col py-6 " id="top">
-        <div className="flex w-full justify-between items-center mb-12 md:mb-24">
-          <IntroCont
-            name="Himanshu"
-            des={["Software Engineer.", "Tech Enthusiast."]}
-          />
+      <div className="flex flex-col py-6 pt-16 md:pt-6" id="top">
+        <div className="flex w-full justify-between items-start md:items-center mb-12 md:mb-24 flex-col md:flex-row gap-6 md:gap-0">
+          <div className="w-full md:w-auto">
+            <IntroCont
+              name="Himanshu"
+              des={["Software Engineer.", "Tech Enthusiast."]}
+            />
+          </div>
           <div className="relative cursor-pointer animate-float hidden md:block mr-8">
-            <CardContainer className=" cursor-pointer">
+            <CardContainer className="cursor-pointer overflow-hidden">
               <Link href="" target="_blank">
-                <div className="">
+                <div className="overflow-hidden">
                   <CardItem>
                     <Image
                       src={myImage}
@@ -75,7 +77,7 @@ export const Introduction = () => {
             <p className="font-jetbrain mb-4 text-2xl text-sky-200/95 md:hidden">
               bio
             </p>
-            <div className=" text-sky-200/95 font-grotesk text-md md:text-xl md:ml-6 select-none font-bold flex-nowrap relative leading-[1.75rem] before:font-grotesk after:font-grotesk before:text-gray-500/50 after:text-gray-500/50 2xl:before:content-['Himan'] before:h-[300px] before:text-[150px] before:font-[800] before:-z-10 before:select-none before:absolute before:top-[-20px] before:left-[60%] webkit_text_stroke before:opacity-[0.35] 2xl:after:content-['shu.'] after:h-[300px] after:text-[150px] after:font-[800] after:-z-10 after:select-none after:absolute after:top-[80px] after:left-[65%] webkit_text_stroke_after after:opacity-[0.35]">
+            <div className=" text-sky-200/95 font-grotesk text-md md:text-xl md:ml-6 select-none font-bold flex-nowrap relative leading-[1.75rem] before:font-grotesk after:font-grotesk before:text-gray-500/50 after:text-gray-500/50 2xl:before:content-['Himan'] before:h-[300px] before:text-[150px] before:font-[800] before:-z-10 before:select-none before:absolute before:top-[-20px] before:left-[45%] webkit_text_stroke before:opacity-[0.35] 2xl:after:content-['shu.'] after:h-[300px] after:text-[150px] after:font-[800] after:-z-10 after:select-none after:absolute after:top-[80px] after:left-[77%] webkit_text_stroke_after after:opacity-[0.35]">
               Hey, I{"'"}m Himanshu I{"'"}m a{" "}
               <Tip name="23" tip="yes thats correct" /> year old full stack
               developer based in India. I{"'"}ve been coding since 2019 and started

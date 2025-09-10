@@ -14,9 +14,9 @@ export const Navbar = () => {
   const [hoveredPath, setHoveredPath] = useState<string | null>("top");
 
   return (
-    <div className="md:flex justify-center items-center hidden ">
-      <div className="rounded-full mb-12 z-[10000000]  backdrop-blur-md  px-16 py-6 mt-3 ">
-        <nav className="flex gap-[100px] relative justify-start w-full z-[100]  rounded-lg">
+    <div className="md:flex justify-center items-center hidden overflow-hidden">
+      <div className="rounded-full mb-12 z-[10000000] backdrop-blur-md px-16 py-6 mt-3">
+        <nav className="flex gap-[60px] lg:gap-[100px] relative justify-start w-full z-[100] rounded-lg overflow-hidden">
           {Navlinks.map((item, index) => {
             const isActive = item.path === pathName;
 

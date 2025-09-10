@@ -69,19 +69,19 @@ export const IntroCont = ({ name, des }: IntroContProps) => {
   const { toast } = useToast();
 
   return (
-    <div className="">
-      <h1 className="text-sky-200/95 text-3xl md:text-8xl font-bold font-grotesk md:before:content-['///'] before:h-[300px] before:text-[175px] before:text-gray-500/50 before:font-[700] before:-z-10  before:select-none before:translate-x-[-100%] before:translate-y-[-20%] webkit_text_stroke before:opacity-[0.25] before:tracking-[-.1em] before:absolute text-[65px] md:text-[96px] text-text_primary relative">
+    <div className="w-full">
+      <h1 className="text-sky-200/95 text-4xl sm:text-5xl md:text-8xl font-bold font-grotesk md:before:content-['///'] before:h-[300px] before:text-[175px] before:text-gray-500/50 before:font-[700] before:-z-10  before:select-none before:translate-x-[-100%] before:translate-y-[-20%] webkit_text_stroke before:opacity-[0.25] before:tracking-[-.1em] before:absolute relative mt-8 md:mt-0">
         {name}
       </h1>
-      <div className="flex flex-col gap-4 mt-5 md:px-3 text-[#ff6d8b]">
+      <div className="flex flex-col gap-3 md:gap-4 mt-4 md:mt-5 md:px-3 text-[#ff6d8b]">
         {des.map((line, index) => {
           return (
             <React.Fragment key={index}>
-              <h3 className="font-jetbrain text-xl md:text-2xl">{line}</h3>
+              <h3 className="font-jetbrain text-lg md:text-xl lg:text-2xl">{line}</h3>
             </React.Fragment>
           );
         })}
-        <h3 className="font-jetbrain text-xl md:text-2xl">
+        <h3 className="font-jetbrain text-lg md:text-xl lg:text-2xl">
           Turns <span className="text-green-200">ideas</span> into{" "}
           <span className="text-green-200">code</span>.
         </h3>
@@ -137,15 +137,15 @@ export const IntroCont = ({ name, des }: IntroContProps) => {
           );
         })}
       </div>
-      <div className=" w-full border-solid border-[1px] border-gray-200/20 bg-stone-800/20 max-w-full relative flex items-center justify-start h-[70px] rounded-2xl gap-8 mt-4 md:mx-3">
-        <div className="w-[10%] h-full bg-cyan-500 rounded-tl-2xl rounded-bl-2xl " />
+      <div className="w-full border-solid border-[1px] border-gray-200/20 bg-stone-800/20 max-w-full relative flex items-center justify-start h-[60px] md:h-[70px] rounded-2xl gap-4 md:gap-8 mt-4 md:mx-3">
+        <div className="w-[10%] min-w-[30px] h-full bg-cyan-500 rounded-tl-2xl rounded-bl-2xl " />
 
-        <h4 className=" text-xl md:text-2xl text-cyan-300 font-jetbrain">
+        <h4 className="text-lg md:text-xl lg:text-2xl text-cyan-300 font-jetbrain flex-1 pr-12">
           npx himanshudev
         </h4>
         <Clipboard
-          className="cursor-pointer text-cyan-300 p-2 w-fit h-fit absolute right-2 md:right-4 rounded-xl border-solid border-[1px]  border-gray-200/20"
-          size={20}
+          className="cursor-pointer text-cyan-300 p-2 w-fit h-fit absolute right-2 md:right-4 rounded-xl border-solid border-[1px] border-gray-200/20"
+          size={18}
           onClick={() => {
             navigator.clipboard.writeText("npx himanshudev");
             toast({
