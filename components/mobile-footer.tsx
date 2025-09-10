@@ -24,13 +24,7 @@ const icons = [
   //   to: "chat",
   // },
 ];
-export const MobileNavbar = ({
-  setshowChat,
-  showChat,
-}: {
-  setshowChat: (value: boolean) => void;
-  showChat: boolean;
-}) => {
+export const MobileNavbar = () => {
   const [selected, setSelected] = useState<string>("top");
   const [scrolled, setScrolled] = useState<boolean>(false);
 
@@ -75,9 +69,7 @@ export const MobileNavbar = ({
                       selected == icon.to
                         ? setSelected("top")
                         : setSelected(icon.to);
-                      if (icon.to == "chat") {
-                        setshowChat(!showChat);
-                      }
+                      // chat toggle removed
                     }}
                   >
                     {icon.icon}

@@ -57,11 +57,7 @@ export default function RootLayout({
       >
         <Toaster />
         {children}
-        {/* <Script
-          defer
-          src="https://stats.himanshu.dev/script.js"
-          data-website-id="c165cf84-ecb7-4f50-b801-8664643291ad"
-        ></Script> */}
+        <Analytics />
       </body>
     </html>
   );
